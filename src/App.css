@@ -36,3 +36,42 @@
     transform: rotate(360deg);
   }
 }
+
+
+.joke-machine {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.category-selector h3, .joke-display h3 {
+  color: #333;
+}
+
+.category-buttons .btn {
+  margin: 5px;
+}
+
+.joke-card {
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  margin-top: 20px;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  font-size: 1.2rem;
+  color: #004d40;
+  font-weight: 500;
+}
+
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
